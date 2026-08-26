@@ -33,7 +33,7 @@ const CustomMapLayer: React.FC = () => {
 
     const basemapUrl =
       //"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi";
-      "https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png";
+      "https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png?key=cb1_25xm_1_a5e5f4d895cbb1738a04b405";
     const basemapLayer = L.tileLayer.wms(basemapUrl, {
       layers: "BlueMarble_NextGeneration",
       format: "image/png",
@@ -49,7 +49,7 @@ const CustomMapLayer: React.FC = () => {
     });
 
     var references = L.tileLayer(
-      "https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png",
+      "https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png?key=cb1_25xm_1_a5e5f4d895cbb1738a04b405",
       {
         noWrap: true,
         minZoom: 3,
