@@ -49,7 +49,8 @@ const CustomMapLayer: React.FC = () => {
     });
 
     var references = L.tileLayer(
-      "https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png?key=cb1_25xm_1_a5e5f4d895cbb1738a04b405",
+      //"https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png?key=cb1_25xm_1_a5e5f4d895cbb1738a04b405",
+      "https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png?key=cb1_25xm_1_a5e5f4d895cbb1738a04b405",
       {
         noWrap: true,
         minZoom: 3,
