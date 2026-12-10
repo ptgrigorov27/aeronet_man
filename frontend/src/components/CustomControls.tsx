@@ -34,7 +34,7 @@ const CustomControls: React.FC = () => {
       reportControl.onAdd = () => {
         const div = L.DomUtil.create("div", "report-link");
         div.innerHTML = `
-          <a href='mailto:terrell.credle@nasa.gov?cc=pawan.gupta@nasa.gov&subject=[BUG REPORT] MAN VISUALIZATION TOOL&body=If applicable, please attach screenshots and explain the issue you are experiencing.' style="display: flex; align-items: center; color: red; background: rgba(255, 255, 255, 0.7); padding: 5px; border-radius: 0px;">
+          <a href='mailto:petar.t.grigorov@nasa.gov?cc=pawan.gupta@nasa.gov&subject=[BUG REPORT] MAN VISUALIZATION TOOL&body=If applicable, please attach screenshots and explain the issue you are experiencing.' style="display: flex; align-items: center; color: red; background: rgba(255, 255, 255, 0.7); padding: 5px; border-radius: 0px;">
             <img src="https://www.openmoji.org/data/color/svg/1F41E.svg" alt="Report Issue" style="width: auto; height: 20px; margin-right: 8px;">
             <strong>Report an issue</strong>
           </a>
@@ -52,7 +52,7 @@ const CustomControls: React.FC = () => {
       githubControl.onAdd = () => {
         const div = L.DomUtil.create("div", "github-link");
         div.innerHTML = `
-          <a href="https://github.com/rell/aeronet_man" target="_blank" style="display: flex; align-items: center; background: rgba(255, 255, 255, 0.7); padding: 5px; border-radius: 0px;">
+          <a href="https://github.com/ptgrigorov27/aeronet_man" target="_blank" style="display: flex; align-items: center; background: rgba(255, 255, 255, 0.7); padding: 5px; border-radius: 0px;">
             <img src="https://www.openmoji.org/data/color/svg/1F6DF.svg" alt="GitHub" style="width: auto; height: 20px; margin-right: 8px;">
             <strong>Repository</strong>
           </a>
